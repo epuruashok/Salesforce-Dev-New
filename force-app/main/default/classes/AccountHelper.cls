@@ -1,4 +1,5 @@
 public with sharing class AccountHelper {
+    // this method will create child contacts for the newly created Accounts.
     public static void createChildContacts(List<Account> accList){
         List<Contact> conList = new List<Contact>();
         for(Account accRec : accList){
